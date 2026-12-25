@@ -3,7 +3,7 @@
 <h3 align="center">AI Engineer | Backend Engineer | RAG & Agentic AI</h3>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6C63FF&center=true&vCenter=true&width=700&lines=I+build+AI+systems+and+then+try+to+break+them;98%25+Recall%405+%7C+hallucination+70%25+%E2%86%92+5%25;Blocked+9%2F9+prompt-injection+PDFs;Open+to+AI+%2F+Backend+roles+(2027+graduate)" alt="Typing animation"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1200&color=6C63FF&center=true&vCenter=true&width=700&lines=I+build+AI+systems+and+then+try+to+break+them;98%25+Recall%405+%7C+hallucination+70%25+%E2%86%92+5%25;Blocked+9%2F9+prompt-injection+PDFs;Looking+for+an+SDE+internship+%7C+Exploring+System+Design" alt="Typing animation"/>
 </p>
 
 <p align="center">
@@ -34,13 +34,26 @@
 
 ## 🚀 About Me
 
-- 💼 **Intern at BNCS** (Oct – Dec 2026).
+- 💼 **AI Intern at BNCS** (Oct – Dec 2026): built a RAG chatbot with **98% Recall@5** and cut hallucination on unanswerable questions from **70% to 5%**.
 - 🎓 B.Tech in Computer Science and Engineering at **NIET, Greater Noida** (2023 – 2027), **CGPA 9.00**.
 - 🔭 Most recent project: **[ClassVault](https://github.com/Vixhal17/ClassVault)**, a multi-tenant RAG platform with role-based access and prompt-injection defense.
 - 🧪 I care about evaluation: benchmarks, baselines and failure analysis before trusting any AI feature.
-- 🎯 Looking for **AI / Backend engineering** internships and full-time roles (graduating 2027).
+- 🎯 **Looking for an SDE internship** (Backend / AI engineering). Graduating in 2027.
+- 🌱 **Currently exploring:** System Design (scalability, caching, queues and reliability).
 - 💬 Ask me about **RAG evaluation, hybrid retrieval, prompt-injection defense, FastAPI and LLM agents**.
 - 📫 Reach me at **[vishal170305@gmail.com](mailto:vishal170305@gmail.com)**.
+
+---
+
+## 🧠 What I've Learned
+
+- **Measure before you trust.** A demo that looks good proves little. Evaluation sets, baselines and failure analysis showed me where my systems really broke.
+- **Silent failures are the worst ones.** A chunking bug in ClassVault quietly dropped 24% of the text and nothing crashed. Now I test the data pipeline, not just the model.
+- **Teach the model to say "I don't know."** Source-grounded answers with citations and refusals cut hallucination from 70% to 5% during my internship.
+- **Never trust uploaded content.** Documents can hide instructions (white-on-white text, footnote overrides, delimiter escapes), so I test prompt-injection attacks on purpose.
+- **Retrieval beats prompting.** Hybrid retrieval (BM25 + dense + RRF) and reranking improved my results more than prompt tweaks did.
+- **Safety rules belong outside the model.** In CommentIQ, hard rules enforced in code gave zero high-stakes auto-replies.
+- **Reliability is a feature.** Failover between LLM providers, rate limiting and async workers keep systems available when things go wrong.
 
 ---
 
