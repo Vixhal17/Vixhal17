@@ -34,7 +34,7 @@
 
 ## 🚀 About Me
 
-- 💼 **AI Intern at BNCS** (Oct – Dec 2026): built a RAG chatbot with **98% Recall@5** and cut hallucination on unanswerable questions from **70% to 5%**.
+- 💼 **Intern at BNCS** (Oct – Dec 2026).
 - 🎓 B.Tech in Computer Science and Engineering at **NIET, Greater Noida** (2023 – 2027), **CGPA 9.00**.
 - 🔭 Most recent project: **[ClassVault](https://github.com/Vixhal17/ClassVault)**, a multi-tenant RAG platform with role-based access and prompt-injection defense.
 - 🧪 I care about evaluation: benchmarks, baselines and failure analysis before trusting any AI feature.
